@@ -13,7 +13,7 @@ int main() {
 	int minElement{ integerArray[0][0] }, minRow{ integerArray[0][0] }, minColumn{ integerArray[0][0] };
 	int maxElement{}, maxRow{}, maxColumn{};
 
-	std::cout << "Ìàññèâ: " << std::endl;
+	std::cout << "ÐœÐ°ÑÑÐ¸Ð²: " << std::endl;
 
 	for (int row{}; row < rows; ++row) {
 		for (int column{}; column < columns; ++column) {
@@ -31,8 +31,8 @@ int main() {
 		}
 		std::cout << std::endl;
 	}
-	std::cout << std::endl << "Èíäåêñ ìèíèìàëüíîãî ýëåìåíòà: " << minRow << " " << minColumn << std::endl;
-	std::cout << "Èíäåêñ ìàêñèìàëüíîãî ýëåìåíòà: " << maxRow << " " << maxColumn << std::endl;;
+	std::cout << std::endl << "Ð˜Ð½Ð´ÐµÐºÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»ÑŒÐ½Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°: " << minRow << " " << minColumn << std::endl;
+	std::cout << "Ð˜Ð½Ð´ÐµÐºÑ Ð¼Ð°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ð¾Ð³Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð°: " << maxRow << " " << maxColumn << std::endl;;
 
 	return EXIT_SUCCESS;
 }
