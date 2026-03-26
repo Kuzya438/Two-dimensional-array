@@ -10,20 +10,20 @@ int main() {
 		{ 7, 8, 9, 10, 11, 12, },
 		{ 13, 14, 15, 16, 17, 18, }
 	};
-	int minElement{ integerArray[0][0] }, minRow{ integerArray[0][0] }, minColumn{ integerArray[0][0] };
-	int maxElement{}, maxRow{}, maxColumn{};
+	int minElement{ integerArray[0][0] }, minRow{}, minColumn{};
+	int maxElement{ integerArray[0][0] }, maxRow{}, maxColumn{};
 
 	std::cout << "Массив: " << std::endl;
 
 	for (int row{}; row < rows; ++row) {
 		for (int column{}; column < columns; ++column) {
 			std::cout << integerArray[row][column] << "\t";
-			if (minElement >= integerArray[row][column]) {
+			if (minElement > integerArray[row][column]) {
 				minElement = integerArray[row][column];
 				minRow = row;
 				minColumn = column;
 			}
-			if (maxElement <= integerArray[row][column]) {
+			if (maxElement < integerArray[row][column]) {
 				maxElement = integerArray[row][column];
 				maxRow = row;
 				maxColumn = column;
